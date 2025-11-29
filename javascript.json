@@ -1,0 +1,75 @@
+{
+	"eslint-script-disable-next-line": {
+		"prefix": "es",
+		"body": [
+			"// eslint-disable-next-line"
+		],
+		"description": "eslint-script-disable-next-line"
+	},
+	"object-entries-js": {
+		"prefix": "obj",
+		"body": [
+			"Object.entries(${1:obj}).forEach(([key, value]) => {",
+			"  console.log('key:', key, 'value:', value)",
+			"})"
+		],
+		"description": "object-entries-js"
+	},
+	"switch-js": {
+		"prefix": "switch",
+		"body": [
+			"switch(${1:variable}) {",
+			"  case 'value1':",
+			"    break",
+			"  default:",
+			"    break",
+			"}"
+		],
+		"description": "switch-js"
+	},
+	"vue-computed": {
+		"prefix": "vcomputed",
+		"body": [
+			"${1:name}: {",
+			"  get() { return this.\\$store.getters.${2:module} },",
+			"  set(val) { this.\\$store.dispatch(`${3:namespace}/\\${${4:type}}`, val) },",
+			"},"
+		],
+		"description": "vue-computed"
+	},
+	"vue-set": {
+		"prefix": "vset",
+		"body": [
+			"this.\\$set(${1:obj}, ${2:key}, ${3:value})"
+		],
+		"description": "vue-set"
+	},
+	"vue-watch": {
+		"prefix": "vwatch",
+		"body": [
+			"${1:ArrOrObj}: {",
+			"  handler() {",
+			"  },",
+			"  deep: true,",
+			"},"
+		],
+		"description": "vue-watch"
+	},
+	"console-log": {
+		"prefix": "log",
+		"body": [
+			"console.log('🦕 ${1:msg}')"
+		],
+		"description": "console-log"
+	},
+	"promises": {
+		"prefix": "promises",
+		"body": [
+			"const promises = [",
+  		"  ${1:awaits},",
+			"]",
+			"const results = await Promise.allSettled(promises)"
+		],
+		"description": "promises"
+	}
+}

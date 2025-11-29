@@ -1,0 +1,9 @@
+{
+	"unocss-text-template": {
+		"prefix": "utext",
+		"body": [
+			"class=\"text-[22px] leading-[32px] font-600\""
+		],
+		"description": "unocss-text-template"
+	},
+}

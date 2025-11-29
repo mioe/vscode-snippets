@@ -1,0 +1,94 @@
+{
+	"vue-template-pug": {
+		"prefix": "vpug",
+		"body": [
+			"<template lang=\"pug\">",
+			"${1:continue}",
+			"</template>"
+		],
+		"description": "vue-template-pug"
+	},
+	"vue-template-html": {
+		"prefix": "vhtml",
+		"body": [
+			"<template>",
+			"${1:continue}",
+			"</template>"
+		],
+		"description": "vue-template-html"
+	},
+	"vue-style": {
+		"prefix": "vss",
+		"body": [
+			"<style scoped>",
+			".pallet {",
+			"  color: ${1:continue};",
+			"}",
+			"</style>"
+		],
+		"description": "vue-style"
+	},
+	"vue-style-sass": {
+		"prefix": "vsass",
+		"body": [
+			"<style scoped lang=\"sass\">",
+			"${1:continue}",
+			"</style>"
+		],
+		"description": "vue-style-sass"
+	},
+	"vue-script-ts": {
+		"prefix": "vts-defineComponent",
+		"body": [
+			"<script lang=\"ts\">",
+			"import { defineComponent } from 'vue'",
+			"",
+			"export default defineComponent({",
+			"  setup() {",
+			"    ${1:continue}",
+			"    return {}",
+			"  },",
+			"})",
+			"</script>"
+		],
+		"description": "vue-script-ts (vue3)"
+	},
+	"vue-script-ts-setup-syntax": {
+		"prefix": "vts",
+		"body": [
+			"<script setup lang=\"ts\">",
+			"${1:continue}",
+			"</script>"
+		],
+		"description": "vue-script-ts-setup-syntax (vue3)"
+	},
+	"vue-script-js-setup-syntax": {
+		"prefix": "vjs",
+		"body": [
+			"<script setup>",
+			"${1:continue}",
+			"</script>"
+		],
+		"description": "vue-script-ts-setup-syntax (vue3)"
+	},
+	"vue-script-js": {
+		"prefix": "vjs2",
+		"body": [
+			"<script>",
+			"export default {",
+			"  ${1:continue}",
+			"}",
+			"</script>"
+		],
+		"description": "vue-script-js"
+	},
+	"vue-i18n-in-file": {
+		"prefix": "vi18n",
+		"body": [
+			"<i18n lang=\"yaml\">",
+			"${1:continue}",
+			"</i18n>"
+		],
+		"description": "vue-i18n-in-file"
+	}
+}
